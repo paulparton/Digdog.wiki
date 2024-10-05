@@ -13,3 +13,5 @@ The users energy will constantly replenish up to the limit e.g 10 bars. We could
 ## Energy betting
 Perhaps every unit is kind of a bet, as killing it rewards the opposition with the same amount of energy it cost to create the unit
 
+## End goal
+Create the minimum viable product (MVP) of this game to release on app stores, like free with some mininal ads or $1 add free. If this takes off the future could hold all sorts of in app purchases / in app stuff store.
